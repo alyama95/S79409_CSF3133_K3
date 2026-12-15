@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <!-- Side Navigation -->
+  <nav class="side-nav" aria-label="KampusFit navigation">
+    <div class="nav-title">KampusFit</div>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main Page Content -->
+  <main class="main-content">
+    <!-- Banner with Semi-Transparent Overlay -->
+    <header class="banner">
+      <img src="kampusfit-banner.jpg" alt="Students exercising together outdoors">
+      <div class="banner-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Train Stronger. Move Together. Thrive on Campus.</p>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-card">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is a campus fitness and wellness community open to students of all fitness levels.
+        We host morning cardio runs, strength circuits, and mobility sessions tailored around student schedules.
+      </p>
+    </section>
+
+    <!-- Coach Profile Card Section -->
+    <section id="coach" class="section-card">
+      <h2>Meet Your Coach</h2>
+      <div class="profile-card">
+        <img src="coach.jpg" alt="Coach Amirul Hakim" class="coach-img">
+        <h3>Coach Amirul Hakim</h3>
+        <p class="coach-role">Head Fitness &amp; Conditioning Coach</p>
+        <p class="coach-bio">
+          Certified group trainer focused on safe technique, stamina building, and healthy habits for busy students.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+        </div>
+        <button type="button" id="contact-coach-btn" class="btn">Contact</button>
+        <p id="coach-contact-info" class="status-text" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Join Form on Image Section -->
+    <section id="join" class="section-card">
+      <h2>Membership Sign-Up</h2>
+
+      <!-- Form Completion Progress Bar -->
+      <div class="progress-box">
+        <div class="progress-container">
+          <div id="form-progress-bar" class="progress-bar"></div>
+        </div>
+        <p id="form-progress-text" class="progress-label">0%</p>
+        <p id="form-ready-msg" class="status-text" aria-live="polite"></p>
+      </div>
+
+      <!-- Sign-Up Form Placed Over Background Image -->
+      <div class="form-bg">
+        <img src="gym-bg.jpg" alt="Fitness studio background" class="form-bg-img">
+        <form id="membership-form" class="signup-form" action="#" method="post">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="full-name" class="track-field" placeholder="Enter your full name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" class="track-field" placeholder="Enter your email" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" class="track-field" placeholder="e.g. 012-3456789" required>
+
+          <label for="activity">Preferred Activity</label>
+          <select id="activity" name="activity" class="track-field" required>
+            <option value="">-- Select an activity --</option>
+            <option value="cardio">Morning Cardio &amp; Running</option>
+            <option value="strength">Strength &amp; Conditioning</option>
+            <option value="hiit">HIIT Circuit Training</option>
+            <option value="mobility">Yoga &amp; Mobility</option>
+          </select>
+
+          <button type="submit" class="btn submit-btn">Submit Membership</button>
+          <p id="submit-confirmation" class="status-text" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
