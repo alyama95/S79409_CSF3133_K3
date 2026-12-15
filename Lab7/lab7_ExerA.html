@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoKampus Volunteer Day</title>
+  <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+  <!--
+    Error 1 (Line 9): .banner had position: static instead of position: relative.
+    Error 2 (Line 12): .banner-text had solid rgb(0, 0, 0) instead of semi-transparent rgba().
+    Error 3 (Line 44): getElementsByClassName("slides") used plural "slides" instead of "slide".
+    Error 4 (Line 49): slides[slideIndex] caused off-by-one/out-of-bounds slide indexing.
+    Error 5 (Line 50): setTimeout(showSlides(), 3000) invoked showSlides() immediately instead of passing showSlides.
+    Error 6 (Line 52): Missing semicolon after let progress = 0.
+    Error 7 (Line 53): getElementById("Join") had wrong case; HTML id is "join".
+    Error 8 (Line 54): Missing closing parenthesis in if (progress <= 100).
+    Error 9 (Line 56): Missing "=" and "%" unit in progress bar width assignment.
+    Error 10 (Line 58): querySelector("collapsible") missed the "." class selector.
+    Error 11 (Line 61): if (panel.style.display = "block") used assignment "=" instead of "===".
+  -->
+
+  <!-- Side Navigation -->
+  <nav class="side-nav" aria-label="Page navigation">
+    <a href="#top-banner">Banner</a>
+    <a href="#slideshow-section">Gallery</a>
+    <a href="#volunteer-section">Volunteer</a>
+    <a href="#faq-section">FAQ</a>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Banner with Transparent Text Overlay -->
+    <header id="top-banner" class="banner">
+      <img src="banner.jpg" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </header>
+
+    <!-- Automatic Slideshow -->
+    <section id="slideshow-section">
+      <h2>Event Highlights</h2>
+      <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+      <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+      <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+    </section>
+
+    <!-- Volunteer Progress Bar -->
+    <section id="volunteer-section">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar"></div>
+      </div>
+      <p id="progress-text">0%</p>
+      <p id="status-message" aria-live="polite"></p>
+      <button type="button" id="join">Join as Volunteer</button>
+      <button type="button" id="reset">Reset</button>
+    </section>
+
+    <!-- Collapsible FAQ Section -->
+    <section id="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button type="button" class="collapsible">Do I need to bring my own gloves or tools?</button>
+      <div class="content"><p>Reusable gloves, trash bags, and saplings will be provided at the check-in booth.</p></div>
+
+      <button type="button" class="collapsible">Will volunteer hours or certificates be given?</button>
+      <div class="content"><p>Yes, registered participants who complete the session receive an e-certificate and co-curricular points.</p></div>
+    </section>
+  </div>
+
+  <script src="lab7_ExerA.js"></script>
+</body>
+</html>
