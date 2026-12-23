@@ -1,0 +1,26 @@
+:root {
+  --bs-primary: #ff5722;
+  --ft-accent: #ff5722;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #0b132b 0%, #1c2541 100%);
+  color: #ffffff;
+  padding: 5rem 0;
+}
+
+.btn-accent {
+  background-color: var(--ft-accent);
+  border-color: var(--ft-accent);
+  color: #ffffff;
+}
+
+.btn-accent:hover {
+  background-color: #e24a1b;
+  border-color: #e24a1b;
+  color: #ffffff;
+}
+
+section {
+  scroll-margin-top: 76px;
+}
